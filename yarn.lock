@@ -4744,10 +4744,10 @@ nth-check@^2.1.1:
   dependencies:
     boolbase "^1.0.0"
 
-nuxt-link-checker@^6.0.1:
-  version "6.0.2"
-  resolved "https://registry.yarnpkg.com/nuxt-link-checker/-/nuxt-link-checker-6.0.2.tgz#cca33fe9025bb609ee7ae805d7889f12986df1df"
-  integrity sha512-9y/J83vR7UHygv8iMpZzDgs4aRqGb1dRAqQgsRaAsLbFFxKoXCUbA/Mn3vT6RDfMeCpNEWcRVEydicVRaCNlgA==
+nuxt-link-checker@^6.0.5:
+  version "6.0.5"
+  resolved "https://registry.yarnpkg.com/nuxt-link-checker/-/nuxt-link-checker-6.0.5.tgz#8b0d9b781d7691ab9d3f26ca85dd7aa52fcc46f0"
+  integrity sha512-q42mzrvDsVOFVQQVhzOJhe3TmiFmWYZ1cmFW7TOUGRdpkur8irrZY5X0xIBra/wSind5vDratm+IWIjlcwRlrw==
   dependencies:
     "@nuxt/kit" "^4.6.2"
     "@vueuse/core" "^15.0.0"
@@ -4756,37 +4756,37 @@ nuxt-link-checker@^6.0.1:
     diff "^9.0.0"
     fuse.js "^7.5.0"
     magic-string "^1.4.3"
-    nuxt-site-config "^5.0.4"
+    nuxt-site-config "^5.1.0"
     nuxtseo-shared "^6.0.4"
     ofetch "^1.5.1"
     pathe "^2.0.3"
     radix3 "^1.1.2"
-    site-config-stack "^5.0.4"
+    site-config-stack "^5.1.0"
     ufo "^1.6.4"
     ultrahtml "^1.7.0"
     unstorage "^1.17.6"
 
-nuxt-site-config-kit@5.0.4:
-  version "5.0.4"
-  resolved "https://registry.yarnpkg.com/nuxt-site-config-kit/-/nuxt-site-config-kit-5.0.4.tgz#a92920679f7071662f3ea4d15b7ca6f09d8cbc4d"
-  integrity sha512-eQ17SE/e2EJsNwf13a6p2C50EbPg36/WW06YNEzdtLIW1BGicGMws1n6+hqow0PXFCZq5C6vcb/zLcL6TXtXjQ==
+nuxt-site-config-kit@5.1.1:
+  version "5.1.1"
+  resolved "https://registry.yarnpkg.com/nuxt-site-config-kit/-/nuxt-site-config-kit-5.1.1.tgz#c9677bfa58921e92f4565a78763b7e96c7d9a745"
+  integrity sha512-3y/ZSbQzbsEraNzpmryRGytxK2T/hwgPS/cAsb7BmYohsVsH/FmcxAYf3SSxnS2NB7NKM63NdbLktof7D0TO1Q==
   dependencies:
     "@nuxt/kit" "^4.6.2"
-    site-config-stack "5.0.4"
+    site-config-stack "5.1.1"
     ufo "^1.6.4"
 
-nuxt-site-config@^5.0.4:
-  version "5.0.4"
-  resolved "https://registry.yarnpkg.com/nuxt-site-config/-/nuxt-site-config-5.0.4.tgz#fcf507fd86ad348a290905f956d84c551bd302de"
-  integrity sha512-0mDnh2SP3lNo3SqOa6NaaJHaZaV/8Wu90oOn9e3DQ3nBwgRUbU9F0H5Mjkgl3ZPGbz5pxcdtj4/lok1kS6gJEA==
+nuxt-site-config@^5.0.4, nuxt-site-config@^5.1.0:
+  version "5.1.1"
+  resolved "https://registry.yarnpkg.com/nuxt-site-config/-/nuxt-site-config-5.1.1.tgz#cff93079c7c508f70175d048d92f99990cf608c6"
+  integrity sha512-BzgJTrpystpqkONXqPAjPCCbmUg7th1iTgHi0UofFnXhb6+Piw7DeC3xrSlJYN9RiGSmlftevpo5Z0cl5D6viQ==
   dependencies:
     "@nuxt/devalue" "^2.0.2"
     "@nuxt/kit" "^4.6.2"
     consola "^3.4.2"
     defu "^6.1.7"
-    nuxt-site-config-kit "5.0.4"
+    nuxt-site-config-kit "5.1.1"
     nuxtseo-shared "^6.0.3"
-    site-config-stack "5.0.4"
+    site-config-stack "5.1.1"
     ufo "^1.6.4"
 
 nuxt@^4.7.1:
@@ -5588,10 +5588,10 @@ sisteransi@^2.0.0:
   resolved "https://registry.yarnpkg.com/sisteransi/-/sisteransi-2.0.1.tgz#e35ee866d04987fc861b13305f6efb2e0d8896db"
   integrity sha512-Xeg0ma58PRiVJnAZKotI4Re8LKcjRIvle3ynYviPguyb7NVYgMqnhCf0zQxxkKj26vxL0ZPsC9cicDyRDeZbwA==
 
-site-config-stack@5.0.4, site-config-stack@^5.0.4:
-  version "5.0.4"
-  resolved "https://registry.yarnpkg.com/site-config-stack/-/site-config-stack-5.0.4.tgz#5ab7eea2e02ad46629b4c74afa6b8ec4d6e249bf"
-  integrity sha512-ruU89qgPoMlBEUogPzU5CO1p6kazyjq4k8N4fb+yfXp31QKwvJsEetw9FuRvIAXCpuPLhfQX9w8H+I06X5XHOQ==
+site-config-stack@5.1.1, site-config-stack@^5.1.0:
+  version "5.1.1"
+  resolved "https://registry.yarnpkg.com/site-config-stack/-/site-config-stack-5.1.1.tgz#8996600ea8d5e791258d48e08a0717f367abd17f"
+  integrity sha512-+rr1nmpzNxR31gs2KJOFKSNdcM2kOTUJVfR4XKBojV1gR3mQbFtFKpPIWvTmjl29DXIAkEm0rrrpdsPrYzN6UQ==
   dependencies:
     ufo "^1.6.4"
 
