@@ -1262,22 +1262,22 @@
     nuxtseo-shared "^6.0.4"
     ufo "^1.6.4"
 
-"@nuxtjs/sitemap@^9.1.0":
-  version "9.2.0"
-  resolved "https://registry.yarnpkg.com/@nuxtjs/sitemap/-/sitemap-9.2.0.tgz#003cefa402008d8e04a822a6b13d3404c94c86ca"
-  integrity sha512-u0OjbmgyLtIWU0+XUxmwxWlfEiIjLqktRp5EbGsz4bMQTUCZciwt23D2C6c8FoIAYjXmw5KRTS7865Bp25iE4Q==
+"@nuxtjs/sitemap@^9.3.0":
+  version "9.3.0"
+  resolved "https://registry.yarnpkg.com/@nuxtjs/sitemap/-/sitemap-9.3.0.tgz#c6eac201e591b38e5b553849fb940e82f0867fc6"
+  integrity sha512-BDEd12OBWkXjMoadXcfAYT7vZJP0GnSySj2UnLlugKVLm4/htB4He3QKX84KDn9YZ6mrwKQtkZkgfJMUR3VGvw==
   dependencies:
     "@nuxt/kit" "^4.6.4"
     consola "^3.4.2"
     defu "^6.1.7"
     nuxt-site-config "^5.0.4"
-    nuxtseo-shared "^6.0.3"
+    nuxtseo-shared "^6.0.5"
     ofetch "^1.5.1"
     ohash "^2.0.11"
     oxc-parser "^0.157.0"
     oxc-walker "^1.1.1"
     radix3 "^1.1.2"
-    sitemapd "^0.2.3"
+    sitemapd "^0.2.4"
     ufo "^1.6.4"
     ultrahtml "^1.7.0"
 
@@ -3645,7 +3645,7 @@ fast-xml-builder@^1.3.2:
     path-expression-matcher "^1.6.2"
     xml-naming "^0.3.0"
 
-fast-xml-parser@^5.11.2:
+fast-xml-parser@^5.12.1:
   version "5.12.1"
   resolved "https://registry.yarnpkg.com/fast-xml-parser/-/fast-xml-parser-5.12.1.tgz#a0f3ebed7a1107db9456c0dd0ed233cbc00ae709"
   integrity sha512-wR8dO/fx+z8C5exuem1e7BKOWvjsuzvjS/tvA/Xu3Z1zQqJGcXrPzXbcAiaMgp2KjreEROcTkmnnisrcmJ2hYQ==
@@ -4860,10 +4860,10 @@ nuxt@^4.7.1:
     vue-component-type-helpers "^3.3.14"
     vue-router "^5.5.3"
 
-nuxtseo-shared@^6.0.3, nuxtseo-shared@^6.0.4:
-  version "6.0.5"
-  resolved "https://registry.yarnpkg.com/nuxtseo-shared/-/nuxtseo-shared-6.0.5.tgz#71b7b688bc0799d320c1d51ea4bff0dc52da6c52"
-  integrity sha512-fnK322sfiP1G0dACPkk/iW7ht3dRMSWw6WP2aX/mhhf1RpgbyxLSI5KqoOKy+e8pweVu4VFBufZq6oahfOQc2w==
+nuxtseo-shared@^6.0.3, nuxtseo-shared@^6.0.4, nuxtseo-shared@^6.0.5:
+  version "6.0.6"
+  resolved "https://registry.yarnpkg.com/nuxtseo-shared/-/nuxtseo-shared-6.0.6.tgz#d97debc75fcad0c53060b7e5604578be4c415374"
+  integrity sha512-LsHVFNPVrzjJl8yKi41mERR68ZwLRILubQXzsVD8I5SCskQcVGzXEjiiCxDp+YAf3m1excsDLnyAmEYTq1/Z6Q==
   dependencies:
     "@nuxt/kit" "^4.6.1"
     consola "^3.4.2"
@@ -5595,12 +5595,12 @@ site-config-stack@5.0.4, site-config-stack@^5.0.4:
   dependencies:
     ufo "^1.6.4"
 
-sitemapd@^0.2.3:
-  version "0.2.3"
-  resolved "https://registry.yarnpkg.com/sitemapd/-/sitemapd-0.2.3.tgz#30f02aadcc096ac3ce6ebbde2921bcd574ebbdd4"
-  integrity sha512-UuyYlb6z2V697SV8aZLeO50MB1EgKcxvag2nepPwQVioyqcNy/F0zB21scwIJ/vxyDcP0E4C3N8wFAgIW6S+5w==
+sitemapd@^0.2.4:
+  version "0.2.4"
+  resolved "https://registry.yarnpkg.com/sitemapd/-/sitemapd-0.2.4.tgz#049d3024fd9f2330adc1dbbaf448d48df9dcf0d0"
+  integrity sha512-fCTQ1p23WSjFyo06GJs6V9hSvyTvTIH7xVppkdltlC34u7z1RU9SM3VuH8CM6oD7gtbCA8UPezN/Y09W8a+0Og==
   dependencies:
-    fast-xml-parser "^5.11.2"
+    fast-xml-parser "^5.12.1"
 
 slash@^5.1.0:
   version "5.1.0"
