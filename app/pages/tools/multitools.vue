@@ -27,8 +27,9 @@
     </SectionHeading>
     <p>
       A multitool lasts longer than a single tool of its material. Its durability is the material's
-      <i>maxUses</i> times <i>multitools.&lt;material&gt;.durabilityModifier</i>, which is 1.5 by
-      default. That lives in the <i class="text-gray-600">assortedmultitools-common</i> config file.
+      <i>maxUses</i> times <i>multitools.&lt;material&gt;.durabilityModifier</i>, which is 4.5 by
+      default. The five tools it is crafted from have 5 times between them, so half a tool of
+      durability is the price of the hotbar space. That lives in the <i class="text-gray-600">assortedmultitools-common</i> config file.
       The material values themselves are shared by every Assorted mod and are explained on the
       <NuxtLink
         class="page-link"
