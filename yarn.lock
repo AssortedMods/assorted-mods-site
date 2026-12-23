@@ -1248,10 +1248,10 @@
     ufo "^1.6.4"
     ultrahtml "^1.7.0"
 
-"@nuxtjs/robots@^7.0.2":
-  version "7.1.0"
-  resolved "https://registry.yarnpkg.com/@nuxtjs/robots/-/robots-7.1.0.tgz#0478b2d778d09c5041ed7e5433f2734fb990a3a6"
-  integrity sha512-+9OgMP5mwTGen0+TwDB5BXL14LlhlSY62eQn/DjuwdTMWcCm8DrnQf1ggCBgNkZpJjapNWpSJlSZ/1dVFd168Q==
+"@nuxtjs/robots@^7.3.1":
+  version "7.3.1"
+  resolved "https://registry.yarnpkg.com/@nuxtjs/robots/-/robots-7.3.1.tgz#0f90200274292b058cc89e42071ee7624234843d"
+  integrity sha512-q56Fp4QYlxHF1nt1WTu7fOwBMjaDa9RlTUw9LJrW4yHnvm/4Tq/ItfxOexcunuxRPKRG6yM8DKOYFz9bh48ryw==
   dependencies:
     "@fingerprintjs/botd" "^2.0.0"
     "@nuxt/kit" "^4.6.4"
@@ -4749,15 +4749,6 @@ nuxt-link-checker@^6.0.5:
     ultrahtml "^1.7.0"
     unstorage "^1.17.6"
 
-nuxt-site-config-kit@5.0.4:
-  version "5.0.4"
-  resolved "https://registry.yarnpkg.com/nuxt-site-config-kit/-/nuxt-site-config-kit-5.0.4.tgz#a92920679f7071662f3ea4d15b7ca6f09d8cbc4d"
-  integrity sha512-eQ17SE/e2EJsNwf13a6p2C50EbPg36/WW06YNEzdtLIW1BGicGMws1n6+hqow0PXFCZq5C6vcb/zLcL6TXtXjQ==
-  dependencies:
-    "@nuxt/kit" "^4.6.2"
-    site-config-stack "5.0.4"
-    ufo "^1.6.4"
-
 nuxt-site-config-kit@5.2.0:
   version "5.2.0"
   resolved "https://registry.yarnpkg.com/nuxt-site-config-kit/-/nuxt-site-config-kit-5.2.0.tgz#410f4792cd69290bd055d2d79a451ad94302359f"
@@ -4767,21 +4758,7 @@ nuxt-site-config-kit@5.2.0:
     site-config-stack "5.2.0"
     ufo "^1.6.4"
 
-nuxt-site-config@^5.0.4:
-  version "5.0.4"
-  resolved "https://registry.yarnpkg.com/nuxt-site-config/-/nuxt-site-config-5.0.4.tgz#fcf507fd86ad348a290905f956d84c551bd302de"
-  integrity sha512-0mDnh2SP3lNo3SqOa6NaaJHaZaV/8Wu90oOn9e3DQ3nBwgRUbU9F0H5Mjkgl3ZPGbz5pxcdtj4/lok1kS6gJEA==
-  dependencies:
-    "@nuxt/devalue" "^2.0.2"
-    "@nuxt/kit" "^4.6.2"
-    consola "^3.4.2"
-    defu "^6.1.7"
-    nuxt-site-config-kit "5.0.4"
-    nuxtseo-shared "^6.0.3"
-    site-config-stack "5.0.4"
-    ufo "^1.6.4"
-
-nuxt-site-config@^5.1.0:
+nuxt-site-config@^5.0.4, nuxt-site-config@^5.1.0:
   version "5.2.0"
   resolved "https://registry.yarnpkg.com/nuxt-site-config/-/nuxt-site-config-5.2.0.tgz#d0cf128e068b56df6b60310bed8bb1ad15715ebe"
   integrity sha512-7Sb+VYwC+sfP5NNZqbObJ0Vs7WXMIC/ipDxFd75MSaST+St1ru/u1Eb+46lrE0lnI6ik7XD7/nMo19jN0c+9uQ==
@@ -4866,20 +4843,7 @@ nuxt@^4.7.1:
     vue-component-type-helpers "^3.3.14"
     vue-router "^5.5.3"
 
-nuxtseo-shared@^6.0.3, nuxtseo-shared@^6.0.4:
-  version "6.0.5"
-  resolved "https://registry.yarnpkg.com/nuxtseo-shared/-/nuxtseo-shared-6.0.5.tgz#71b7b688bc0799d320c1d51ea4bff0dc52da6c52"
-  integrity sha512-fnK322sfiP1G0dACPkk/iW7ht3dRMSWw6WP2aX/mhhf1RpgbyxLSI5KqoOKy+e8pweVu4VFBufZq6oahfOQc2w==
-  dependencies:
-    "@nuxt/kit" "^4.6.1"
-    consola "^3.4.2"
-    defu "^6.1.7"
-    ofetch "^1.5.1"
-    radix3 "^1.1.2"
-    std-env "^4.3.0"
-    ufo "^1.6.4"
-
-nuxtseo-shared@^6.0.5:
+nuxtseo-shared@^6.0.3, nuxtseo-shared@^6.0.4, nuxtseo-shared@^6.0.5:
   version "6.0.7"
   resolved "https://registry.yarnpkg.com/nuxtseo-shared/-/nuxtseo-shared-6.0.7.tgz#b93d1b4b5c545548481a222a0fce138dae45347c"
   integrity sha512-DaKDsXtfom9+eMjl2F7Bie7gOprmarqvwbmnongfAkNWj2X7ffTI1FEvuQbj5UqNPcLRQy0O8CK7j6DksK1NKg==
@@ -5602,13 +5566,6 @@ sisteransi@^2.0.0:
   version "2.0.1"
   resolved "https://registry.yarnpkg.com/sisteransi/-/sisteransi-2.0.1.tgz#e35ee866d04987fc861b13305f6efb2e0d8896db"
   integrity sha512-Xeg0ma58PRiVJnAZKotI4Re8LKcjRIvle3ynYviPguyb7NVYgMqnhCf0zQxxkKj26vxL0ZPsC9cicDyRDeZbwA==
-
-site-config-stack@5.0.4:
-  version "5.0.4"
-  resolved "https://registry.yarnpkg.com/site-config-stack/-/site-config-stack-5.0.4.tgz#5ab7eea2e02ad46629b4c74afa6b8ec4d6e249bf"
-  integrity sha512-ruU89qgPoMlBEUogPzU5CO1p6kazyjq4k8N4fb+yfXp31QKwvJsEetw9FuRvIAXCpuPLhfQX9w8H+I06X5XHOQ==
-  dependencies:
-    ufo "^1.6.4"
 
 site-config-stack@5.2.0, site-config-stack@^5.1.0:
   version "5.2.0"
