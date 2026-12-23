@@ -17,10 +17,10 @@
   dependencies:
     js-yaml "^4.1.0"
 
-"@aws-cdk/asset-awscli-v1@2.2.297":
-  version "2.2.297"
-  resolved "https://registry.yarnpkg.com/@aws-cdk/asset-awscli-v1/-/asset-awscli-v1-2.2.297.tgz#546e56b0a6b6bf29bc7680b4d19d3afa9af6047b"
-  integrity sha512-8Fqkqn0ddOQoZHg3nTzwJ+ZZn9sogXy6G9JQO8lH3nbU8ZNSPXwfL+1yXFjwnchuL8AOfU5qrWaLl4JYcN40ZA==
+"@aws-cdk/asset-awscli-v1@2.2.298":
+  version "2.2.298"
+  resolved "https://registry.yarnpkg.com/@aws-cdk/asset-awscli-v1/-/asset-awscli-v1-2.2.298.tgz#1d4ebb82230fa1e0d87a9cbd892f94969b9c3214"
+  integrity sha512-RdZtjdGvEU2LXxjtXWKpWgaacFELzUzr/dLv+a7CdlfVqEtieDPDJi29XhxRlNkLk0pKt3N23dBFLE1ELZkbLA==
 
 "@aws-cdk/asset-node-proxy-agent-v6@^2.1.3":
   version "2.1.3"
@@ -36,7 +36,7 @@
     jsonschema "^1.5.0"
     semver "^7.8.5"
 
-"@aws-cdk/cloud-assembly-schema@^55.6.0":
+"@aws-cdk/cloud-assembly-schema@^55.7.0":
   version "55.7.0"
   resolved "https://registry.yarnpkg.com/@aws-cdk/cloud-assembly-schema/-/cloud-assembly-schema-55.7.0.tgz#332ffc3ab935f9b094fca463d39cbf9ac410d8c0"
   integrity sha512-sgGkFDggs9mKQgUrpnMgCDq/suZ6mVpT1925rpemR1M8wempVtVtbT6WeEWsS15jZoxKY9a9xqSQbyG+BdT5aA==
@@ -44,7 +44,7 @@
     jsonschema "^1.5.0"
     semver "^7.8.6"
 
-"@aws/cloudformation-validate@~1.17.0":
+"@aws/cloudformation-validate@~1.17.1":
   version "1.17.1"
   resolved "https://registry.yarnpkg.com/@aws/cloudformation-validate/-/cloudformation-validate-1.17.1.tgz#d7e27705e2131626651967d27291bad88a203f6e"
   integrity sha512-Rf3ISGZYfXq1c0fOSYYt33UvF5lSmphnl8JpCvlFMyAa5qc7GECXc8kPq1HL5+62leUQWMIiWceYjkuQhhJmZw==
@@ -761,6 +761,11 @@
   resolved "https://registry.yarnpkg.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.0.tgz#b1d69b8938aab4c292f7fde628c47dc1dbd737ef"
   integrity sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==
 
+"@isaacs/nonrecursive-glob-match@^1.1.10":
+  version "1.1.10"
+  resolved "https://registry.yarnpkg.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.10.tgz#b3087b177b0e6530bdfc550cd26a56e1ed18d338"
+  integrity sha512-pQMvZGBgtTvvolXXMI9LP5wlvBWgSXYV9tsjn46E7oh6+LSm+xKCLwBEGblk6XUlyjcbKd1m4khoIwaiMCXs+w==
+
 "@jridgewell/gen-mapping@^0.3.12", "@jridgewell/gen-mapping@^0.3.5":
   version "0.3.13"
   resolved "https://registry.yarnpkg.com/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz#6342a19f44347518c93e43b1ac69deb3c4656a1f"
@@ -1248,10 +1253,10 @@
     ufo "^1.6.4"
     ultrahtml "^1.7.0"
 
-"@nuxtjs/robots@^7.0.2":
-  version "7.1.0"
-  resolved "https://registry.yarnpkg.com/@nuxtjs/robots/-/robots-7.1.0.tgz#0478b2d778d09c5041ed7e5433f2734fb990a3a6"
-  integrity sha512-+9OgMP5mwTGen0+TwDB5BXL14LlhlSY62eQn/DjuwdTMWcCm8DrnQf1ggCBgNkZpJjapNWpSJlSZ/1dVFd168Q==
+"@nuxtjs/robots@^7.3.1":
+  version "7.3.1"
+  resolved "https://registry.yarnpkg.com/@nuxtjs/robots/-/robots-7.3.1.tgz#0f90200274292b058cc89e42071ee7624234843d"
+  integrity sha512-q56Fp4QYlxHF1nt1WTu7fOwBMjaDa9RlTUw9LJrW4yHnvm/4Tq/ItfxOexcunuxRPKRG6yM8DKOYFz9bh48ryw==
   dependencies:
     "@fingerprintjs/botd" "^2.0.0"
     "@nuxt/kit" "^4.6.4"
@@ -2599,31 +2604,31 @@ autoprefixer@^10.7.1:
     picocolors "^1.1.1"
     postcss-value-parser "^4.2.0"
 
-aws-cdk-lib@^2.278.0:
-  version "2.278.0"
-  resolved "https://registry.yarnpkg.com/aws-cdk-lib/-/aws-cdk-lib-2.278.0.tgz#0c8e458ac76468cc2336a7b56b00b1bae5aa15f1"
-  integrity sha512-E5OfaAeWGpZk9TWUodhsNLLCPzM8ObydK5BewEgfOGwYt6UA+8po/+SyLLuFr4DoSjw17vMZg9eCNP6nlymNJg==
+aws-cdk-lib@^2.279.0:
+  version "2.279.0"
+  resolved "https://registry.yarnpkg.com/aws-cdk-lib/-/aws-cdk-lib-2.279.0.tgz#6352066c2880fe32c38b61b566a71bd9628b1ca9"
+  integrity sha512-beYzen9rzw7GAtLypYJAC3jEGlH9jLtI0bx/dHt2EP74nZhvd3dJGSsUGSfxYRPzMo1ZngxMQKQEd/7/opUDNg==
   dependencies:
-    "@aws-cdk/asset-awscli-v1" "2.2.297"
+    "@aws-cdk/asset-awscli-v1" "2.2.298"
     "@aws-cdk/asset-node-proxy-agent-v6" "^2.1.3"
     "@aws-cdk/cloud-assembly-api" "^2.5.0"
-    "@aws-cdk/cloud-assembly-schema" "^55.6.0"
-    "@aws/cloudformation-validate" "~1.17.0"
+    "@aws-cdk/cloud-assembly-schema" "^55.7.0"
+    "@aws/cloudformation-validate" "~1.17.1"
     "@balena/dockerignore" "^1.0.2"
     case "1.6.3"
     fs-extra "^11.4.1"
     ignore "^5.3.2"
     jsonschema "^1.5.0"
     mime-types "^2.1.35"
-    minimatch "^11.0.9"
+    minimatch "^11.0.12"
     punycode "^2.3.1"
     semver "^7.8.6"
     yaml "1.10.3"
 
-aws-cdk@^2.1149.0:
-  version "2.1149.0"
-  resolved "https://registry.yarnpkg.com/aws-cdk/-/aws-cdk-2.1149.0.tgz#a4ce48aeeeef1a9ed0540412ff547f6ff580efab"
-  integrity sha512-Cj6iGj/lVCf8iSFNZeSjpTbh42yO1uINg9pSYcBJ3wfTwWRk0xQGu2YAi/iON+RWEWGJlJNT+TNewBx05Wd9Sw==
+aws-cdk@^2.1151.0:
+  version "2.1152.0"
+  resolved "https://registry.yarnpkg.com/aws-cdk/-/aws-cdk-2.1152.0.tgz#dad99c26c66345eb368c37cb4e6297e119864a01"
+  integrity sha512-3L3p2C0FC62rejd9jbJpPaUVxzrSMzCfDdCpNVe7JmNnxWfNfX+lwca9YIqEH7CJJaXXUnBmpvx6GHxM6QxDrQ==
 
 b4a@^1.6.4, b4a@^1.8.1, b4a@^1.9.0:
   version "1.9.0"
@@ -2708,6 +2713,13 @@ brace-expansion@^5.0.12:
   version "5.1.0"
   resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-5.1.0.tgz#719c6a5c65fc0dee849b69ff25b4c023458537e2"
   integrity sha512-aa11Dv491GKnYqxaul3aRJ0szew7yMJMfZPnqD44NjGrZXoj62l41OEDDpdpC4eE2P88vBFfLuSyRhpG91NUvg==
+  dependencies:
+    balanced-match "^4.0.2"
+
+brace-expansion@^5.1.6:
+  version "5.1.6"
+  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-5.1.6.tgz#a02ee8a59184a210f9af961ee23db89191a1e107"
+  integrity sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==
   dependencies:
     balanced-match "^4.0.2"
 
@@ -3657,10 +3669,10 @@ fetchdts@^0.2.0:
   resolved "https://registry.yarnpkg.com/fetchdts/-/fetchdts-0.2.0.tgz#f65de59f3f058ae45ee29d8a1eb6fe091d11d234"
   integrity sha512-PJb4ZTGT2/wK78RmVrxZITStWabhZlKBsL52VOgq+c7clEkdHdEB+0rtzrXCbZJqeYJj+IwNWYqB5/G6vouA6A==
 
-fflate@^0.8.3:
-  version "0.8.3"
-  resolved "https://registry.yarnpkg.com/fflate/-/fflate-0.8.3.tgz#bc27d8eb30343d4d512abb03480202ce65d825fc"
-  integrity sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==
+fflate@^0.8.4:
+  version "0.8.4"
+  resolved "https://registry.yarnpkg.com/fflate/-/fflate-0.8.4.tgz#a30a20ba2cadec377d4a029cb9e530e9af10c880"
+  integrity sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ==
 
 "file-entry-cache@11.1.5 || >11.1.6 <12":
   version "11.1.5"
@@ -4502,13 +4514,21 @@ mimic-fn@^4.0.0:
   resolved "https://registry.yarnpkg.com/mimic-fn/-/mimic-fn-4.0.0.tgz#60a90550d5cb0b239cca65d893b1a53b29871ecc"
   integrity sha512-vqiC06CuhBTUdZH+RYl8sFrL096vA45Ok5ISO6sE/Mr1jRbGH4Csnhi8f3wKVl7x8mO4Au7Ir9D3Oyv1VYMFJw==
 
-minimatch@^10.2.2, minimatch@^11.0.1, minimatch@^11.0.5, minimatch@^11.0.9, "minimatch@^9.0.3 || ^10.1.2 || ^11.0.1":
+minimatch@^10.2.2, minimatch@^11.0.1, minimatch@^11.0.5, "minimatch@^9.0.3 || ^10.1.2 || ^11.0.1":
   version "11.0.10"
   resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.10.tgz#082ab490cc2f93849ecd04eed8175060fdd7c5c8"
   integrity sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==
   dependencies:
     "@isaacs/nonrecursive-glob-match" "^1.1.0"
     brace-expansion "^5.0.12"
+
+minimatch@^11.0.12:
+  version "11.0.22"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.22.tgz#eef35019c2e2b3b780b7086ff562538de56e56d0"
+  integrity sha512-1/hfIjxy9W/DwrhEJSixQiEok82IMlLFK8Wsov3AkQrDz4nYD2jkRhSApxw0enJAodDGUf6Z14aS0IFj5f9SxA==
+  dependencies:
+    "@isaacs/nonrecursive-glob-match" "^1.1.10"
+    brace-expansion "^5.1.6"
 
 minipass@^7.1.2, minipass@^7.1.3:
   version "7.1.3"
@@ -6317,7 +6337,7 @@ vue-eslint-parser@^10.4.1:
     esquery "^1.6.0"
     semver "^7.6.3"
 
-vue-router@^5.5.3, vue-router@^5.6.0:
+vue-router@^5.5.3:
   version "5.6.1"
   resolved "https://registry.yarnpkg.com/vue-router/-/vue-router-5.6.1.tgz#c6483c2e4bd01dd67391c7afef09203704c6ed23"
   integrity sha512-CgcxR/XBuqaDKwu0QnSEzosjPq7hbLXVhov5SD8CHmnh6NYjJRHuWFOfJhZvB6XCc7NGYl6sttHRxai+VUJ30g==
@@ -6332,6 +6352,27 @@ vue-router@^5.5.3, vue-router@^5.6.0:
     mlly "^1.8.2"
     muggle-string "^1.0.4"
     nostics "^1.3.0"
+    pathe "^2.0.3"
+    picomatch "^4.0.7"
+    scule "^1.3.0"
+    tinyglobby "^0.2.17"
+    unplugin "^3.7.0"
+    unplugin-utils "^0.3.2"
+
+vue-router@^5.7.6:
+  version "5.7.6"
+  resolved "https://registry.yarnpkg.com/vue-router/-/vue-router-5.7.6.tgz#46817b021283edfed7e8ef3d99f857687a682248"
+  integrity sha512-bOdyiLOAwf+f5Kzr65M3Ab72mNpLc1mSrS0G+Bq0isu0wxK8D4aYVQLW/jac1s5NRn0+nEYwqEH66PTEWxpu2g==
+  dependencies:
+    "@vue-macros/common" "^3.1.4"
+    "@vue/devtools-api" "^8.2.1"
+    ast-walker-scope "^0.10.0"
+    chokidar "^6.0.0"
+    confbox "^0.3.2"
+    local-pkg "^2.0.0"
+    magic-string "^1.4.5"
+    mlly "^1.8.2"
+    nostics "^1.4.0"
     pathe "^2.0.3"
     picomatch "^4.0.7"
     scule "^1.3.0"
